@@ -1,16 +1,16 @@
 Task ID,Task Name,Duration (days),Predecessors,Start Day,Finish Day,Start Date,Finish Date
 1,Requirements Gathering,5,-,1,5,2026-12-22,2026-12-26
-2,Use Case Analysis,3,1,5,7,2026-12-26,2026-12-28
-3,System Architecture Design,4,2,7,10,2026-12-28,2026-12-31
-4,Database Design,3,2,7,9,2026-12-28,2026-12-30
-5,UI/UX Prototyping,5,2,7,11,2026-12-28,2027-01-01
-6,Setup Development Environment,2,1,5,6,2026-12-26,2026-12-27
-7,Frontend Development,10,"5,6",11,20,2027-01-01,2027-01-10
-8,Backend Development,12,"3,4,6",10,21,2026-12-31,2027-01-11
-9,API Integration,5,"7,8",21,25,2027-01-11,2027-01-15
-10,Testing (Unit + Integration),7,9,25,31,2027-01-15,2027-01-21
-11,User Acceptance Testing,4,10,31,34,2027-01-21,2027-01-24
-12,Bug Fixing,3,11,34,36,2027-01-24,2027-01-26
-13,Deployment Preparation,2,10,31,32,2027-01-21,2027-01-22
-14,Final Deployment,1,"12,13",36,36,2027-01-26,2027-01-26
-15,Project Documentation,8,1,5,12,2026-12-26,2027-01-02
+2,Use Case Analysis,3,1,6,8,2026-12-27,2026-12-29
+3,System Architecture Design,4,2,9,12,2026-12-30,2027-01-02
+4,Database Design,3,2,9,11,2026-12-30,2027-01-01
+5,UI/UX Prototyping,5,2,9,13,2026-12-30,2027-01-03
+6,Setup Development Environment,2,1,6,7,2026-12-27,2026-12-28
+7,Frontend Development,10,"5,6",14,23,2027-01-04,2027-01-13
+8,Backend Development,12,"3,4,6",13,24,2027-01-03,2027-01-14
+9,API Integration,5,"7,8",25,29,2027-01-15,2027-01-19
+10,Testing (Unit + Integration),7,9,30,36,2027-01-20,2027-01-26
+11,User Acceptance Testing,4,10,37,40,2027-01-27,2027-01-30
+12,Bug Fixing,3,11,41,43,2027-01-31,2027-02-02
+13,Deployment Preparation,2,10,37,38,2027-01-27,2027-01-28
+14,Final Deployment,1,"12,13",44,44,2027-02-03,2027-02-03
+15,Project Documentation,8,1,6,13,2026-12-27,2027-01-03

@@ -1,25 +1,14 @@
-# CMPE314 Lab 1 – Individual Submission
+CMPE314 Lab 1 – Individual Submission
 
-## Included files
-- `index.html` – GitHub Pages home page for the project.
-- `gantt_chart.png` – Gantt chart image.
-- `gantt_tasks.csv` – Editable task schedule and dependencies.
+Files: index.html, gantt_chart.png, gantt_tasks.csv, README.txt
+Project: Student Task Management System
+Student: Aya Lyamouni
+Student number: 22312179
+Class group: Individual Submission
 
-## Project
-**Student Task Management System**
+The corrected Gantt chart includes all 15 tasks from the lab handout. Dependencies are finish-to-start: each task starts the day after its predecessors finish.
+Project start: 22 December 2026
+Project completion milestone: 03 February 2027
 
-Prepared as an individual submission:
-- Student: Aya Lyamouni
-- Student number: 22312179
-- Class group: Individual Submission
-
-## Publish with GitHub Pages
-1. Create a GitHub repository and upload all three files to the repository root.
-2. Open **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then save.
-5. Wait for GitHub Pages to publish the site. Copy the generated URL for submission.
-6. If required, add the lab instructor under **Settings → Collaborators** with Write access. The instructor's GitHub username was not provided, so it has not been added.
-
-## Schedule note
-The Gantt chart uses the 15 sample tasks and predecessor relationships from the supplied Lab 1 PDF. Project start date: 22 December 2026. Durations are calendar days for this illustrative schedule.
+GitHub repository: https://github.com/aya176/CMPE314-Lab1
+GitHub Pages: https://ayal76.github.io/CMPE314-Lab1/
