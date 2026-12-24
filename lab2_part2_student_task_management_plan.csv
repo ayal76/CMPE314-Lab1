@@ -1,0 +1,16 @@
+﻿Task ID,Task Name,Duration (days),Dependencies,Assigned Resource,Role/Phase,Start Date,Finish Date
+P1,Define project scope and user stories,3,-,Aya Lyamouni,Requirements,2026-12-24,2026-12-26
+P2,Gather and document requirements,3,P1,Aya Lyamouni,Requirements,2026-12-27,2026-12-29
+P3,Create UI wireframes and screen flow,4,P1,Aya Lyamouni,Design,2026-12-30,2027-01-02
+P4,Design system architecture,3,P2,Aya Lyamouni,Design,2027-01-03,2027-01-05
+P5,Design database structure,3,P4,Aya Lyamouni,Design,2027-01-06,2027-01-08
+P6,Set up GitHub repository and development environment,1,-,Aya Lyamouni,Setup,2027-01-09,2027-01-09
+P7,Develop student dashboard and task interface,8,"P3,P6",Aya Lyamouni,Frontend,2027-01-10,2027-01-17
+P8,Develop task management and deadline features,10,"P4,P5,P6",Aya Lyamouni,Backend,2027-01-18,2027-01-27
+P9,Integrate frontend and backend,4,"P7,P8",Aya Lyamouni,Integration,2027-01-28,2027-01-31
+P10,Perform unit and integration testing,5,P9,Aya Lyamouni,Testing,2027-02-01,2027-02-05
+P11,Fix bugs and refine features,3,P10,Aya Lyamouni,Testing,2027-02-06,2027-02-08
+P12,Perform user acceptance testing,2,P11,Aya Lyamouni,Testing,2027-02-09,2027-02-10
+P13,Prepare user and technical documentation,4,P2,Aya Lyamouni,Documentation,2027-02-11,2027-02-14
+P14,Deploy the completed system,1,P12,Aya Lyamouni,Deployment,2027-02-15,2027-02-15
+P15,Final review and submission,1,"P13,P14",Aya Lyamouni,Finalization,2027-02-16,2027-02-16
