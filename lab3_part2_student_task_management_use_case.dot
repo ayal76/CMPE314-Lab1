@@ -1,0 +1,21 @@
+
+digraph StudentTask {
+ graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.5", ranksep="0.8", label="STUDENT TASK MANAGEMENT SYSTEM — USE CASE DIAGRAM", labelloc=t, fontsize=21, fontname="Arial"];
+ node [fontname="Arial", fontsize=11]; edge [fontname="Arial", fontsize=9, color="#475569"];
+ Student [shape=plaintext,label="Student"];
+ subgraph cluster_system { label="Student Task Management System"; color="#2563eb"; style="rounded"; penwidth=2;
+  Register [shape=ellipse,label="Create Account"];
+  Login [shape=ellipse,label="Log In"];
+  Dashboard [shape=ellipse,label="View Dashboard"];
+  Create [shape=ellipse,label="Create Task"];
+  Edit [shape=ellipse,label="Edit Task"];
+  Delete [shape=ellipse,label="Delete Task"];
+  Due [shape=ellipse,label="Set / Update Due Date"];
+  Priority [shape=ellipse,label="Set Task Priority"];
+  Progress [shape=ellipse,label="Update Task Progress"];
+  View [shape=ellipse,label="View Tasks & Deadlines"];
+  Filter [shape=ellipse,label="Filter / Sort Tasks"];
+ }
+ Student -> Register; Student -> Login; Student -> Dashboard; Student -> Create; Student -> Edit; Student -> Delete; Student -> Due; Student -> Priority; Student -> Progress; Student -> View; Student -> Filter;
+ Dashboard -> View [style=dashed,label="«include»"]; Create -> Due [style=dashed,label="«include»"]; Create -> Priority [style=dashed,label="«include»"]; Edit -> Due [style=dashed,label="may update"]; Edit -> Priority [style=dashed,label="may update"];
+}

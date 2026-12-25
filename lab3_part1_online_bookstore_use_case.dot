@@ -1,0 +1,30 @@
+
+digraph OnlineBookstore {
+ graph [rankdir=LR, bgcolor="white", pad="0.3", nodesep="0.45", ranksep="0.8", label="ONLINE BOOKSTORE — USE CASE DIAGRAM", labelloc=t, fontsize=22, fontname="Arial"];
+ node [fontname="Arial", fontsize=11]; edge [fontname="Arial", fontsize=9, color="#475569"];
+ Customer [shape=plaintext, label="Customer"];
+ RegisteredCustomer [shape=plaintext, label="Registered\nCustomer"];
+ Admin [shape=plaintext, label="Administrator"];
+ Payment [shape=plaintext, label="Payment\nGateway"];
+ Email [shape=plaintext, label="Email\nSystem"];
+ subgraph cluster_system { label="Online Bookstore System"; color="#2563eb"; style="rounded"; penwidth=2;
+  Search [shape=ellipse,label="Search Books"];
+  View [shape=ellipse,label="View Book Details"];
+  Login [shape=ellipse,label="Log In"];
+  Cart [shape=ellipse,label="Add Books to Cart"];
+  Order [shape=ellipse,label="Place Order"];
+  Checkout [shape=ellipse,label="Provide Shipping &\nPayment Information"];
+  Process [shape=ellipse,label="Process Payment"];
+  Confirmation [shape=ellipse,label="Send Order\nConfirmation"];
+  Notify [shape=ellipse,label="Send Order Status\nNotification"];
+  Inventory [shape=ellipse,label="Manage Inventory"];
+  Add [shape=ellipse,label="Add New Book"];
+  Update [shape=ellipse,label="Update Book Details"];
+  Remove [shape=ellipse,label="Remove Out-of-Print Book"];
+  Status [shape=ellipse,label="View / Update Order Status"];
+ }
+ Customer -> Search; Customer -> View;
+ RegisteredCustomer -> Search; RegisteredCustomer -> View; RegisteredCustomer -> Login; RegisteredCustomer -> Cart; RegisteredCustomer -> Order; RegisteredCustomer -> Notify;
+ Admin -> Inventory; Admin -> Status; Admin -> Add; Admin -> Update; Admin -> Remove;
+ Order -> Checkout [style=dashed,label="«include»"]; Order -> Process [style=dashed,label="«include»"]; Process -> Payment; Order -> Confirmation [style=dashed,label="after success"]; Confirmation -> Email; Status -> Notify [style=dashed,label="triggers"];
+}
