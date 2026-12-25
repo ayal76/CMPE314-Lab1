@@ -1,0 +1,16 @@
+Task ID,Task Name,Duration (days),Predecessors,Start Day,End Day,Notes
+1,Requirements Gathering,5,,1,5,
+2,Use Case Analysis,3,1,6,8,
+3,System Architecture Design,4,2,9,12,
+4,Database Design,3,2,9,11,Can start after use cases
+5,UI/UX Prototyping,5,2,9,13,
+6,Setup Development Environment,2,1,6,7,Can start after requirements
+7,Frontend Development,10,"5,6",14,23,Depends on UI prototype and env
+8,Backend Development,12,"3,4,6",13,24,"Depends on architecture, DB, env"
+9,API Integration,5,"7,8",25,29,After both frontend/backend ready
+10,Testing (Unit + Integration),7,9,30,36,
+11,User Acceptance Testing,4,10,37,40,
+12,Bug Fixing,3,11,41,43,
+13,Deployment Preparation,2,10,37,38,Can start after testing begins
+14,Final Deployment,1,"12,13",44,44,
+15,Project Documentation,8,1,6,13,"Runs in parallel, finalize at end"
