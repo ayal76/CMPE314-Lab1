@@ -1,0 +1,16 @@
+CMPE314 – Lab 1 + Lab 2 (Part 1 and Part 2)
+Project: Hotel Reservation System
+
+FOLDER STRUCTURE
+- Root files (index.html, README.md, gantt-tasks.csv, assets/) = Lab 1 project website.
+- lab2/index.html + part1-resource-gantt.png + part1-resource-allocation.csv = Lab 2 Part 1.
+- lab2/part2/index.html + hotel-reservation-project-gantt.png + hotel-reservation-project-schedule.csv = Lab 2 Part 2.
+
+UPLOAD
+Upload the contents of this ZIP into the existing GitHub repository root, keeping the folders exactly as shown.
+Do not upload the ZIP file itself. If GitHub asks about replacing a same-named file, this bundle contains the Lab 1 root website and the Lab 2 pages in their own folders.
+
+PAGES URLS (replace repository name if needed)
+Lab 1: https://ayal76.github.io/CMPE314-Group-Project1/
+Lab 2 Part 1: https://ayal76.github.io/CMPE314-Group-Project1/lab2/
+Lab 2 Part 2: https://ayal76.github.io/CMPE314-Group-Project1/lab2/part2/
