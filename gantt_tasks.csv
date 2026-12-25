@@ -1,0 +1,17 @@
+Task ID,Task Name,Duration (days),Predecessors,Start Day,Finish Day
+1,Requirements Gathering,5,,1,5
+2,Use Case Analysis,3,1,6,8
+3,System Architecture Design,4,2,9,12
+4,Database Design,3,2,9,11
+5,UI/UX Prototyping,5,2,9,13
+6,Setup Development Environment,2,1,6,7
+7,Frontend Development,10,"5,6",14,23
+8,Backend Development,12,"3,4,6",13,24
+9,API Integration,5,"7,8",25,29
+10,Testing (Unit + Integration),7,9,30,36
+11,User Acceptance Testing,4,10,37,40
+12,Bug Fixing,3,11,41,43
+13,Deployment Preparation,2,10,37,38
+14,Final Deployment,1,"12,13",44,44
+15,Project Documentation,8,1,6,13
+16,Project Completed (Milestone),0,14,45,45
