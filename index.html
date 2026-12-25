@@ -1,111 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CMPE314 Software Engineering project page for the Hotel Reservation System.">
-  <title>Hotel Reservation System | CMPE314</title>
-  <style>
-    :root {
-      --navy: #172554;
-      --blue: #2563eb;
-      --light: #eff6ff;
-      --ink: #1f2937;
-      --muted: #64748b;
-      --page: #f8fafc;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--ink);
-      background: var(--page);
-      line-height: 1.65;
-    }
-    header {
-      color: white;
-      padding: 64px max(7%, calc((100% - 1050px) / 2));
-      background: linear-gradient(120deg, var(--navy), var(--blue));
-    }
-    .tag {
-      display: inline-block;
-      padding: 6px 12px;
-      border: 1px solid #ffffff70;
-      border-radius: 20px;
-      font-size: 13px;
-    }
-    h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; margin: 20px 0 12px; }
-    header p { max-width: 700px; color: #dbeafe; font-size: 18px; margin-bottom: 0; }
-    main { max-width: 1050px; margin: -24px auto 48px; padding: 0 20px; }
-    section {
-      background: white; border-radius: 16px; padding: 28px;
-      margin: 20px 0; box-shadow: 0 8px 24px #0f172a0d;
-    }
-    h2 { color: var(--navy); margin-top: 0; }
-    .meta, .grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px;
-    }
-    .meta div { padding: 14px; background: var(--page); border-radius: 10px; }
-    .label {
-      display: block; color: var(--muted); font-size: 12px;
-      text-transform: uppercase; letter-spacing: .06em;
-    }
-    .feature { background: var(--light); border-radius: 12px; padding: 18px; }
-    .feature h3 { margin: 0 0 8px; color: var(--navy); }
-    .chart { width: 100%; height: auto; display: block; border-radius: 10px; }
-    .note { color: var(--muted); font-size: 14px; }
-    a { color: var(--blue); }
-    footer { text-align: center; color: var(--muted); padding: 25px; font-size: 14px; }
-    @media (max-width: 600px) {
-      header { padding: 48px 22px; }
-      section { padding: 21px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 2 – Part 1 | Resource Allocation</title>
+<style>
+:root{--navy:#172554;--blue:#2563eb;--light:#eff6ff;--ink:#1f2937;--muted:#64748b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f8fafc;color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:34px 20px}main{max-width:1050px;margin:28px auto;padding:0 18px}
+h1{margin:0 0 8px}h2{color:var(--navy);margin-top:30px}.sub{color:#dbeafe}
+.card{background:white;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin:18px 0}
+img{width:100%;height:auto;border-radius:8px;border:1px solid #e2e8f0}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e2e8f0}th{background:var(--light);color:var(--navy)}
+small,.muted{color:var(--muted)}a{color:var(--blue)}.staff{display:flex;flex-wrap:wrap;gap:10px}
+.staff span{background:var(--light);border-radius:8px;padding:8px 12px}
+</style>
 </head>
 <body>
-  <header>
-    <span class="tag">CMPE314 · Software Engineering</span>
-    <h1>Hotel Reservation System</h1>
-    <p>A web-based system that helps guests explore hotel rooms, check availability, and manage reservations.</p>
-  </header>
-
-  <main>
-    <section>
-      <h2>Project Overview</h2>
-      <p>The Hotel Reservation System is designed to make the room-booking process clear and convenient.
-      Guests can browse room information, review availability, and submit reservation requests.
-      Administrators can maintain room details and manage customer reservations.</p>
-    </section>
-
-    <section>
-      <h2>Project Information</h2>
-      <div class="meta">
-        <div><span class="label">Course</span><strong>CMPE314 – Software Engineering</strong></div>
-        <div><span class="label">Project Title</span><strong>Hotel Reservation System</strong></div>
-        <div><span class="label">Class Group</span><strong>Individual Project</strong></div>
-        <div><span class="label">Student</span><strong><a href="https://github.com/aval76">Aya Lyamouni</a></strong></div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Main Features</h2>
-      <div class="grid">
-        <div class="feature"><h3>Room Browsing</h3><p>View room types, descriptions, and basic details.</p></div>
-        <div class="feature"><h3>Availability</h3><p>Check whether rooms are available for selected dates.</p></div>
-        <div class="feature"><h3>Reservations</h3><p>Create and review booking requests.</p></div>
-        <div class="feature"><h3>Administration</h3><p>Manage room information and customer reservations.</p></div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Project Gantt Chart</h2>
-      <p>Development tasks, durations, dependencies, and the project completion milestone.</p>
-      <img class="chart" src="assets/gantt-chart.png" alt="Gantt chart for the Hotel Reservation System project">
-      <p class="note">The timeline is shown in working-day units. Task numbers correspond to the dependency list in the project plan.</p>
-    </section>
-  </main>
-
-  <footer>CMPE314 · Hotel Reservation System · Individual Project</footer>
-</body>
-</html>
+<header><h1>CMPE314 – Software Engineering</h1><div class="sub">Lab 2 · Part 1: Resource Allocation on the Sample Gantt Chart</div></header>
+<main>
+<section class="card"><h2>Purpose</h2>
+<p>This page presents the Lab 1 sample project schedule with staff assignments. The fictional demo staff list from the lab handout is used for this individual exercise.</p></section>
+<section class="card"><h2>Updated Sample Gantt Chart</h2>
+<img src="part1-resource-gantt.png" alt="Sample Gantt chart with assigned staff members">
+<p><a href="part1-resource-allocation.csv">Download the resource allocation schedule (CSV)</a></p>
+<small>Schedule bars use project-day units calculated from the task durations and predecessor relationships in the lab handout.</small></section>
+<section class="card"><h2>Staff List</h2><div class="staff">
+<span><b>Alex Chen</b> – Project Manager</span><span><b>Jamie Lee</b> – Lead Developer / Backend</span>
+<span><b>Taylor Smith</b> – Frontend Developer</span><span><b>Morgan Brown</b> – QA / Tester</span>
+<span><b>Casey Johnson</b> – DevOps / Support</span></div></section>
+<section class="card"><h2>Resource Allocation Explanation</h2>
+<ul>
+<li><b>Alex Chen</b> is assigned to Requirements Gathering and Use Case Analysis because the Project Manager oversees project coordination and helps clarify client needs.</li>
+<li><b>Jamie Lee</b> handles System Architecture Design, Database Design, Backend Development, and Bug Fixing because these tasks match the backend and system-design role.</li>
+<li><b>Taylor Smith</b> handles UI/UX Prototyping, Frontend Development, and API Integration because these tasks involve the user interface and connecting the frontend with backend services.</li>
+<li><b>Morgan Brown</b> handles Project Documentation, Testing, and User Acceptance Testing because the QA role fits verification and feedback; documentation is scheduled in parallel after requirements.</li>
+<li><b>Casey Johnson</b> handles Development Environment Setup, Deployment Preparation, and Final Deployment because these tasks match DevOps and support responsibilities.</li>
+</ul>
+<p>Each task has one primary assignee. The assignments are arranged so that the same person is not assigned to overlapping tasks in this schedule.</p>
+</section>
+<section class="card"><h2>Assumptions</h2>
+<ul><li>Durations and dependencies follow the sample task list in Lab 2.</li><li>Each named staff member is treated as available for the assigned task duration.</li><li>Project Documentation starts after Requirements Gathering and runs in parallel with later development work.</li><li>Deployment Preparation starts after Testing begins, as indicated in the sample notes; Final Deployment waits for both Bug Fixing and Deployment Preparation.</li></ul>
+</section>
+<p class="muted">Prepared for individual submission · CMPE314</p>
+</main></body></html>
