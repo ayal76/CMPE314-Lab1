@@ -1,7 +1,54 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Task Management System | CMPE314</title><style>:root{--navy:#172554;--blue:#2563eb;--light:#eff6ff;--ink:#1f2937;--muted:#64748b}*{box-sizing:border-box}body{margin:0;font:16px/1.6 Arial,sans-serif;color:var(--ink);background:#f8fafc}header{background:linear-gradient(135deg,#172554,#2563eb);color:white;padding:45px 20px;text-align:center}header p{color:#dbeafe}main{max-width:1100px;margin:28px auto;padding:0 18px 48px}section{background:white;border:1px solid #e2e8f0;border-radius:14px;padding:24px;margin:18px 0;box-shadow:0 4px 16px #0f172a0a}h2{color:var(--navy);margin-top:0}.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}.meta div{background:var(--light);padding:14px;border-radius:10px}small{display:block;color:var(--muted);font-weight:bold;text-transform:uppercase}.chart{width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px}a{color:var(--blue)}.note{background:#f8fafc;border-left:4px solid var(--blue);padding:12px 16px}footer{text-align:center;color:var(--muted);padding:20px}</style></head><body><header><h1>Student Task Management System</h1><p>CMPE314 – Software Engineering | Lab 2: Resource Allocation and Project Planning</p></header><main>
-<section><h2>Student and Project Information</h2><div class="meta"><div><small>Project</small><b>Student Task Management System</b></div><div><small>Course</small><b>CMPE314 – Software Engineering</b></div><div><small>Submission</small><b>Individual Submission</b></div><div><small>Student</small><b>Aya Lyamouni</b></div><div><small>Student Number</small><b>22312179</b></div></div></section>
-<section><h2>Project Description</h2><p>The Student Task Management System is a proposed application that helps university students organize coursework, assignments, deadlines, and study tasks in one place. Students can create, edit, prioritize, and track academic tasks through a simple dashboard.</p><h3>Objectives</h3><ul><li>Create, edit, and organize academic tasks.</li><li>Set due dates and priority levels.</li><li>Track task progress and upcoming deadlines.</li><li>Provide an easy-to-use student dashboard.</li></ul></section>
-<section><h2>Lab 1 – Original Sample Gantt Chart</h2><p>The original Lab 1 sample chart is retained.</p><img class="chart" src="gantt_chart.png" alt="Original Lab 1 Gantt chart"><p><a href="gantt_tasks.csv">Download Lab 1 task schedule (CSV)</a></p></section>
-<section><h2>Lab 2 – Part 1: Resource Allocation</h2><p>The 15 sample tasks are assigned to the fictional staff members listed in the lab handout. Assignments follow their roles. Tasks assigned to the same person are scheduled without overlap.</p><img class="chart" src="lab2_part1_resource_gantt.png" alt="Sample Gantt chart with resource assignments"><p><a href="lab2_part1_sample_resource_allocation.csv">Download Part 1 resource allocation (CSV)</a></p><h3>Allocation Explanation</h3><ul><li>Alex Chen (Project Manager): requirements gathering and use-case analysis.</li><li>Jamie Lee (Lead Developer / Backend): architecture, database, backend development, and bug fixing.</li><li>Taylor Smith (Frontend Developer): UI/UX, frontend development, and API integration.</li><li>Morgan Brown (QA / Tester): documentation, testing, and user acceptance testing.</li><li>Casey Johnson (DevOps / Support): environment setup and deployment tasks.</li></ul><p class="note"><b>Scheduling assumption:</b> Lab 1 dependencies are preserved. When one staff member has multiple tasks, the schedule prevents simultaneous assignments.</p></section>
-<section><h2>Lab 2 – Part 2: Term Project Plan</h2><p>The project plan covers requirements, design, environment setup, implementation, integration, testing, documentation, deployment, and final submission.</p><img class="chart" src="lab2_part2_project_gantt.png" alt="Student Task Management System project Gantt chart"><p><a href="lab2_part2_student_task_management_plan.csv">Download Part 2 project schedule (CSV)</a></p><h3>Assumptions and Roles</h3><ul><li>This is an individual submission; Aya Lyamouni is responsible for all project tasks.</li><li>Durations are estimates in calendar days.</li><li>Dependencies identify tasks that must finish before dependent tasks begin.</li><li>The single-student schedule avoids overlapping work assignments.</li><li>Scope includes a dashboard, task creation and editing, deadlines, priorities, and progress tracking.</li></ul></section>
-<section><h2>Submission Checklist</h2><ul><li>Updated sample Gantt chart with resource assignments.</li><li>Explanation of resource-allocation decisions.</li><li>Term project Gantt chart and project-plan description.</li><li>Instructor remains a collaborator on the GitHub repository.</li></ul><p class="note">Prepared as an individual submission. Keep the lab instructor as a collaborator as required by the handout.</p></section></main><footer>CMPE314 – Software Engineering | Lab 2 | Aya Lyamouni – 22312179</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMPE314 - Student Task Management System</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:1050px;margin:40px auto;padding:0 20px;line-height:1.6;color:#202938}
+header{background:#17365d;color:white;padding:28px;border-radius:12px}
+h2{color:#17365d;margin-top:32px}
+.card{background:#f3f6fa;padding:18px;border-radius:10px;margin:18px 0}
+img{max-width:100%;height:auto;border:1px solid #d5dce5;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid #d5dce5;padding:8px;text-align:left}
+th{background:#e9eff7}
+</style>
+</head>
+<body>
+<header>
+<h1>Student Task Management System</h1>
+<p>CMPE314 – Software Engineering | Lab 1: Collaborative Project Setup and Gantt Charting</p>
+<p><strong>Student:</strong> Aya Lyamouni &nbsp; | &nbsp; <strong>Student ID:</strong> 22312179</p>
+</header>
+<section class="card">
+<h2>Project Description</h2>
+<p>The Student Task Management System is a software project designed to help students organize their academic tasks, deadlines, and progress in one place. The system will provide a simple way to create, update, prioritize, and track tasks so students can manage their study workload more effectively.</p>
+</section>
+<h2>Project Gantt Chart</h2>
+<p>The chart below presents the project tasks, durations, and dependencies. The schedule uses relative project days, beginning on Day 1.</p>
+<img src="gantt_chart.png" alt="Gantt chart for Student Task Management System">
+<h2>Task Schedule</h2>
+<p>For the detailed task list and dependencies, see <a href="gantt_tasks.csv">gantt_tasks.csv</a>.</p>
+<table>
+<thead><tr><th>ID</th><th>Task</th><th>Duration</th><th>Predecessors</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Requirements Gathering</td><td>5 days</td><td>—</td></tr>
+<tr><td>2</td><td>Use Case Analysis</td><td>3 days</td><td>1</td></tr>
+<tr><td>3</td><td>System Architecture Design</td><td>4 days</td><td>2</td></tr>
+<tr><td>4</td><td>Database Design</td><td>3 days</td><td>2</td></tr>
+<tr><td>5</td><td>UI/UX Prototyping</td><td>5 days</td><td>2</td></tr>
+<tr><td>6</td><td>Setup Development Environment</td><td>2 days</td><td>1</td></tr>
+<tr><td>7</td><td>Frontend Development</td><td>10 days</td><td>5, 6</td></tr>
+<tr><td>8</td><td>Backend Development</td><td>12 days</td><td>3, 4, 6</td></tr>
+<tr><td>9</td><td>API Integration</td><td>5 days</td><td>7, 8</td></tr>
+<tr><td>10</td><td>Testing (Unit + Integration)</td><td>7 days</td><td>9</td></tr>
+<tr><td>11</td><td>User Acceptance Testing</td><td>4 days</td><td>10</td></tr>
+<tr><td>12</td><td>Bug Fixing</td><td>3 days</td><td>11</td></tr>
+<tr><td>13</td><td>Deployment Preparation</td><td>2 days</td><td>10</td></tr>
+<tr><td>14</td><td>Final Deployment</td><td>1 day</td><td>12, 13</td></tr>
+<tr><td>15</td><td>Project Documentation</td><td>8 days</td><td>1</td></tr>
+</tbody></table>
+<h2>Project Completion</h2>
+<p>The project is considered complete after final deployment and completion of the required documentation.</p>
+</body></html>
